@@ -1,0 +1,164 @@
+body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    nav {
+      background-color: rgb(0, 122, 128);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+    }
+
+    nav h1 {
+      color: white;
+      margin: 0;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li {
+     margin-left: 20px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero {
+      position: relative;
+      padding: 50px 20px;
+      background-color: antiquewhite;
+      min-height: 300px;
+    }
+
+    .hero img {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 150px;
+  height: auto;
+  
+}
+#projects {
+  background-color: #f9f9f9;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+}
+
+#projects h2 {
+  text-align: center;
+  color: teal;
+  margin-bottom: 30px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.project-card {
+  background-color: white;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.project-card h3 {
+  color: rgb(0, 122, 128);
+  margin-top: 0;
+}
+#about {
+  background-color: #fff8f0;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+}
+
+#about h2 {
+  text-align: center;
+  color: teal;
+  margin-bottom: 20px;
+}
+
+#about p {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+}
+
+
+    .hero h1 {
+      margin-top: 0;
+    }
+
+    .resume-link {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: rgb(0, 122, 128);
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .resume-link:hover {
+      background-color: rgb(0, 100, 105);
+    }
+.mine {
+  border-radius: 50%;
+  width: 600px;
+  height: 600px;
+  object-fit: cover;
+  display: block; 
+  margin: 0 auto; 
+}
+
+  
+
+    #Contact{
+        background-color: bisque;
+        padding: 30px;
+    
+        margin: auto;
+        padding:20px;
+        font-family: Arial, Helvetica, sans-serif;
+      
+
+    }
+    #Contact h2{
+        text-align: center;
+        color: teal;
+    }
+    #Contact input,textarea{
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+ #Contact button{
+    margin-top: 15px;
+    padding: 10px;
+    width:100%;
+    background-color: white;
+    border-radius: 4px;
+ }
+ 
+ #Contact button:hover{
+    background-color: white;
+ }

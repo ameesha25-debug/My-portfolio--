@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <h1>My Portfolio</h1>
+      <ul>
+        <li><a href="">Home</a></li>
+        <li><a href="">Skills</a></li>
+        <li><a href="">Projects</a></li>
+        <li><a href="">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+<section class="hero">
+    <img src="my image.jpg" alt="Ameesha's Photo"  class="mine"/>
+    <h1>Hey! I am Ameesha.</h1>
+    <p>I am a Web Designer.</p>
+    <a class="resume-link" href="resume.pdf" download="Ameesha_Singh_Resume.pdf">
+       Download My Resume
+    </a>
+  </section>
+  <section id="about">
+  <h2>About Me</h2>
+  <p>
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur et augue nec sapien lacinia varius. 
+    Suspendisse potenti. Nulla facilisi. In hac habitasse platea dictumst. Integer quis lorem ut libero ultrices convallis. 
+    Sed gravida felis nec turpis tincidunt, vitae porttitor sapien rutrum.
+  </p>
+</section>
+  <section id="projects">
+  <h2>My Projects</h2>
+  <div class="project-grid">
+    <div class="project-card">
+      <h3>Portfolio Website</h3>
+      <p>A responsive portfolio website to showcase my skills and projects.</p>
+    </div>
+    <div class="project-card">
+      <h3>Todo App</h3>
+      <p>A simple task management app built using HTML, CSS, and JavaScript.</p>
+    </div>
+    <div class="project-card">
+      <h3>Weather App</h3>
+      <p>Fetches real-time weather data using an API and displays it cleanly.</p>
+    </div>
+    <div class="project-card">
+      <h3>Blog Template</h3>
+      <p>A clean and modern blog layout .</p>
+    </div>
+  </div>
+</section>
+
+
+
+  <section id ="Contact">
+    <h2>Contact Me</h2>
+    <label for="name">Name</label>
+    <input type="text" id="name"  placeholder="Your name" required>
+    <label for="email">Email</label>
+    <input type="email" id="email"  placeholder="Your email" pattern="[a-zA-Z]+@[a-zA-Z]+\.[a-zA-Z]{2,}" required>
+     <label for="phone">Phone no.</label>
+      <input type="tel" id="phone" placeholder="Your Phone Number" pattern="[0-9]{10}" required>
+    <label for="message">Message</label>
+      
+    <textarea id="message"   placeholder="Your message"  rows="10" required></textarea>
+    <button type="submit">Send Your Message</button>
+    </section>
+</body>
+</html>
